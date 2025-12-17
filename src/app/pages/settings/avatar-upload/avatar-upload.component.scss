@@ -1,0 +1,14 @@
+:host{
+  display: grid;
+  grid-gap: 32px;
+  grid-template-columns: 123px 1fr;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--light-color);
+}
+.avatar{
+  width: 123px;
+  height: 123px;
+}
+.avatar-input{
+  display: none;
+}

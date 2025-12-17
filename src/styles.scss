@@ -1,0 +1,124 @@
+@import "font";
+@import "margins";
+:root{
+  --light-color: #ffffff;
+  --dark-color: #000000;
+  --primary-color: #AE7AFF;
+  --dark-hover-color: #161616;
+  --light-transparent: rgba(255, 255, 255, 0.75);
+}
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+body{
+  height: 100dvh;
+  background-image: url(/assets/imgs/background.png);
+  font-family: "JetBrains Mono", sans-serif;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+}
+.skill-tags{
+  display: inline;
+  padding: 4px;
+  border: 1px solid var(--light-color);
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 12px;
+  height: 24px;
+}
+.btns{
+  width: 100%;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--dark-color);
+  padding: 10px 20px;
+  font-weight: 700;
+  line-height: 24px;
+  font-size: 14px;
+}
+.h6{
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 800;
+}
+.subtitle{
+  font-size: 14px;
+  line-height: 20px;
+}
+.tt-control-label{
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  display: block;
+}
+.h1{
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 800;
+
+}
+
+.tt-input{
+  color: var(--light-color);
+  margin-top: 8px;
+  display: block;
+  padding: 12px 20px;
+  background-color: var(--dark-color);
+  border: 1px solid var(--light-color);
+  width: 100%;
+  border-radius: 3px;
+}
+button{
+  cursor: pointer;
+}
+.medium-text{
+  font-family: "JetBrains Mono", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+.regular{
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+.tt-form-input{
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 21px;
+  border:none;
+  border-bottom: 1px solid var(--light-color);
+  padding: 12px 0;
+  background: none;
+  color: var(--light-color);
+  outline: none;
+}
+.tt-form-label{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+}
+.tt-form-label__text{
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--light-transparent);
+}
+.tt-textarea{
+  height: 84px;
+  resize: none;
+}
+
+
+
+
+
